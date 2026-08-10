@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<!-- ============================ CONFIGURAÇÕES ============================ -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layara Oliver | Sobrancelhas, Dermopigmentação e Remoção a Laser</title>
+<meta name="description" content="Conheça o trabalho de Layara Oliver com sobrancelhas, dermopigmentação, micropigmentação e remoção a laser em João Pessoa e Natal. Agende seu atendimento.">
+<meta name="keywords" content="sobrancelhas João Pessoa, dermopigmentação João Pessoa, micropigmentação João Pessoa, remoção de tatuagem João Pessoa, remoção a laser João Pessoa, nanopigmentação, sobrancelhas Miramar, Layara Oliver">
+<meta name="author" content="Layara Oliver">
+<meta name="theme-color" content="#FAF8F5">
+<link rel="canonical" href="https://layaraoliver.com.br/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Layara Oliver">
+<meta property="og:title" content="Layara Oliver | Sobrancelhas, Dermopigmentação e Remoção a Laser">
+<meta property="og:description" content="Sobrancelhas, dermopigmentação e remoção a laser com técnica, naturalidade e atendimento individualizado. João Pessoa e Natal.">
+<meta property="og:url" content="https://layaraoliver.com.br/">
+<!-- SUBSTITUIR PELA IMAGEM OFICIAL DE COMPARTILHAMENTO (1200x630) -->
+<meta property="og:image" content="og-layara-oliver.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Layara Oliver | Sobrancelhas, Dermopigmentação e Remoção a Laser">
+<meta name="twitter:description" content="Sobrancelhas, dermopigmentação e remoção a laser em João Pessoa e Natal.">
+
+<!-- Fontes -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        offwhite:  '#FAF8F5',
+        ivory:     '#F5F1EB',
+        cream:     '#EEE8E0',
+        nude:      '#CDB5A7',
+        bege:      '#D9CDC2',
+        taupe:     '#9C877B',
+        espresso:  '#312824',
+        brown:     '#40342F',
+        charcoal:  '#292524',
+        champagne: '#B79A6B',
+        gold:      '#A98A5A'
+      },
+      fontFamily: {
+        display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        sans: ['Manrope', 'system-ui', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+
+<style>
+  :root{
+    --offwhite:#FAF8F5; --ivory:#F5F1EB; --cream:#EEE8E0;
+    --nude:#CDB5A7; --bege:#D9CDC2; --taupe:#9C877B;
+    --espresso:#312824; --brown:#40342F; --charcoal:#292524;
+    --champagne:#B79A6B; --gold:#A98A5A;
+    --ease:cubic-bezier(.22,1,.36,1);
+  }
+  html{scroll-behavior:smooth; -webkit-text-size-adjust:100%;}
+  body{background:var(--offwhite); color:var(--espresso); font-family:'Manrope',system-ui,sans-serif; overflow-x:hidden;}
+  ::selection{background:var(--nude); color:#fff;}
+
+  /* Foco visível */
+  a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{
+    outline:2px solid var(--gold); outline-offset:3px; border-radius:2px;
+  }
+
+  .eyebrow{font-size:.6875rem; letter-spacing:.22em; text-transform:uppercase; font-weight:600; color:var(--taupe);}
+  .rule{height:1px; background:linear-gradient(90deg,var(--champagne),transparent);}
+
+  /* ---------- PRELOADER ---------- */
+  #preloader{position:fixed; inset:0; z-index:200; background:var(--offwhite); display:flex; flex-direction:column;
+    align-items:center; justify-content:center; transition:transform 1s var(--ease), opacity .6s ease;}
+  #preloader.done{transform:translateY(-101%);}
+  .pl-mono{font-family:'Cormorant Garamond',serif; font-size:clamp(2.6rem,9vw,4.2rem); letter-spacing:.14em; color:var(--espresso); line-height:1;}
+  .pl-bar{position:relative; width:min(240px,58vw); height:1px; background:var(--cream); overflow:hidden;}
+  .pl-bar span{position:absolute; inset:0; width:0%; background:var(--champagne);}
+
+  /* ---------- REVEALS ---------- */
+  [data-reveal]{opacity:0; transform:translateY(24px);
+    transition:opacity .9s var(--ease), transform .9s var(--ease); transition-delay:var(--d,0ms);}
+  [data-reveal].in{opacity:1; transform:none;}
+
+  .mask{overflow:hidden; display:block;}
+  .mask>span{display:block; transform:translateY(105%); transition:transform 1.1s var(--ease); transition-delay:var(--d,0ms);}
+  .ready .mask>span{transform:none;}
+
+  .fade-up{opacity:0; transform:translateY(18px); transition:opacity 1s var(--ease), transform 1s var(--ease); transition-delay:var(--d,0ms);}
+  .ready .fade-up{opacity:1; transform:none;}
+
+  /* ---------- MARQUEE ---------- */
+  .marquee{overflow:hidden; white-space:nowrap; -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+    mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);}
+  .marquee__track{display:inline-flex; will-change:transform; animation:marquee 42s linear infinite;}
+  .marquee__track>span{padding-right:0;}
+  @keyframes marquee{to{transform:translateX(-50%);}}
+
+  /* ---------- PLACEHOLDERS DE IMAGEM ---------- */
+  .ph{position:relative; width:100%; height:100%; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    gap:.9rem; background:linear-gradient(150deg,var(--ivory) 0%,var(--cream) 55%,var(--bege) 100%);}
+  .ph::after{content:""; position:absolute; inset:10px; border:1px solid rgba(183,154,107,.28); pointer-events:none;}
+  .ph-label{font-size:.5625rem; letter-spacing:.2em; text-transform:uppercase; color:var(--taupe); text-align:center;
+    padding:0 1.2rem; line-height:1.7; font-weight:600;}
+  .ph-mark{width:34px; height:1px; background:var(--champagne);}
+  .clamp2{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;}
+  .media{position:relative; overflow:hidden; background:var(--cream);}
+  .media img{width:100%; height:100%; object-fit:cover; display:block; transition:transform 1.1s var(--ease);}
+  .card:hover .media img{transform:scale(1.045);}
+
+  /* ---------- CARDS ---------- */
+  .card{transition:transform .5s var(--ease), border-color .5s var(--ease), box-shadow .5s var(--ease);}
+  .card:hover{transform:translateY(-4px); border-color:rgba(183,154,107,.55); box-shadow:0 18px 40px -28px rgba(49,40,36,.45);}
+
+  /* Link com underline animado */
+  .ulink{position:relative; display:inline-block;}
+  .ulink::after{content:""; position:absolute; left:0; bottom:-3px; width:100%; height:1px; background:currentColor;
+    transform:scaleX(0); transform-origin:right; transition:transform .5s var(--ease);}
+  .ulink:hover::after,.ulink:focus-visible::after{transform:scaleX(1); transform-origin:left;}
+
+  /* Botão principal */
+  .btn-fill{position:relative; overflow:hidden; isolation:isolate;}
+  .btn-fill::before{content:""; position:absolute; inset:0; background:var(--gold); transform:translateY(101%);
+    transition:transform .5s var(--ease); z-index:-1;}
+  .btn-fill:hover::before,.btn-fill:focus-visible::before{transform:translateY(0);}
+
+  /* ---------- FILTROS ---------- */
+  .chip{transition:color .35s var(--ease), border-color .35s var(--ease), background-color .35s var(--ease);}
+  .chip[aria-pressed="true"]{background:var(--espresso); color:var(--offwhite); border-color:var(--espresso);}
+
+  /* ---------- FAQ ---------- */
+  .faq-panel{max-height:0; overflow:hidden; transition:max-height .55s var(--ease), opacity .45s var(--ease); opacity:0;}
+  .faq-item.open .faq-panel{opacity:1;}
+  .faq-sign{position:relative; width:13px; height:13px; flex:none;}
+  .faq-sign::before,.faq-sign::after{content:""; position:absolute; background:var(--espresso); transition:transform .45s var(--ease), opacity .45s var(--ease);}
+  .faq-sign::before{top:6px; left:0; width:13px; height:1px;}
+  .faq-sign::after{left:6px; top:0; height:13px; width:1px;}
+  .faq-item.open .faq-sign::after{transform:rotate(90deg); opacity:0;}
+
+  /* ---------- MODAL ---------- */
+  #modal{opacity:0; pointer-events:none; transition:opacity .4s var(--ease);}
+  #modal.open{opacity:1; pointer-events:auto;}
+  #modal .panel{transform:translateY(22px) scale(.985); transition:transform .5s var(--ease);}
+  #modal.open .panel{transform:none;}
+
+  /* ---------- FLUTUANTES ---------- */
+  .float-in{opacity:0; transform:translateY(14px); transition:opacity .6s var(--ease), transform .6s var(--ease);}
+  .float-in.show{opacity:1; transform:none;}
+
+  /* ---------- MENU MOBILE ---------- */
+  #mobileMenu{clip-path:inset(0 0 100% 0); transition:clip-path .6s var(--ease);}
+  #mobileMenu.open{clip-path:inset(0 0 0 0);}
+
+  /* Vertical text */
+  .vertical{writing-mode:vertical-rl; text-orientation:mixed;}
+
+  /* Scrollbar discreta */
+  ::-webkit-scrollbar{width:10px;}
+  ::-webkit-scrollbar-track{background:var(--ivory);}
+  ::-webkit-scrollbar-thumb{background:var(--bege);}
+  ::-webkit-scrollbar-thumb:hover{background:var(--nude);}
+
+  /* ---------- REDUÇÃO DE MOVIMENTO ---------- */
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *,*::before,*::after{animation-duration:.001ms !important; animation-iteration-count:1 !important; transition-duration:.001ms !important;}
+    [data-reveal],.fade-up{opacity:1 !important; transform:none !important;}
+    .mask>span{transform:none !important;}
+    .marquee__track{animation:none !important;}
+  }
+</style>
+<noscript>
+  <style>
+    #preloader{display:none !important;}
+    [data-reveal],.fade-up{opacity:1 !important; transform:none !important;}
+    .mask>span{transform:none !important;}
+    #waFloat{opacity:1 !important; transform:none !important;}
+  </style>
+</noscript>
+</head>
+
+<body class="antialiased">
+
+<a href="#conteudo" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[300] focus:bg-espresso focus:text-offwhite focus:px-5 focus:py-3 focus:text-sm">Pular para o conteúdo</a>
+
+<!-- ============================ PRELOADER ============================ -->
+<div id="preloader" aria-hidden="true">
+  <div class="text-center">
+    <p class="pl-mono">LO</p>
+    <p class="eyebrow mt-4 mb-8">Layara Oliver · Beauty Expert</p>
+    <div class="pl-bar mx-auto"><span id="plFill"></span></div>
+    <p class="mt-4 font-sans text-[11px] tracking-[.25em] text-taupe"><span id="plNum">0</span>%</p>
+  </div>
+</div>
+
+<!-- ============================ HEADER ============================ -->
+<header id="header" class="fixed top-0 inset-x-0 z-[100] transition-all duration-500">
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+    <div id="headerInner" class="flex items-center justify-between py-5 transition-all duration-500 border-b border-transparent">
+
+      <a href="#inicio" class="leading-none" aria-label="Layara Oliver, início">
+        <span class="block font-display text-xl sm:text-2xl tracking-[.18em] text-espresso">LAYARA OLIVER</span>
+        <span class="block mt-1 text-[9px] sm:text-[10px] tracking-[.34em] text-taupe font-semibold">BEAUTY EXPERT</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8" aria-label="Navegação principal">
+        <a href="#inicio" class="ulink text-[13px] tracking-wide text-brown hover:text-espresso">Início</a>
+        <a href="#layara" class="ulink text-[13px] tracking-wide text-brown hover:text-espresso">Layara</a>
+        <a href="#procedimentos" class="ulink text-[13px] tracking-wide text-brown hover:text-espresso">Procedimentos</a>
+        <a href="#resultados" class="ulink text-[13px] tracking-wide text-brown hover:text-espresso">Resultados</a>
+        <a href="#localizacao" class="ulink text-[13px] tracking-wide text-brown hover:text-espresso">Localização</a>
+        <a href="#faq" class="ulink text-[13px] tracking-wide text-brown hover:text-espresso">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-3 sm:gap-4">
+        <a id="igHeader" href="#" target="_blank" rel="noopener" aria-label="Instagram de Layara Oliver"
+           class="hidden sm:grid place-items-center w-10 h-10 border border-bege text-brown hover:border-champagne hover:text-espresso transition-colors">
+          <i data-lucide="instagram" class="w-[17px] h-[17px]"></i>
+        </a>
+        <a id="ctaHeader" href="#" target="_blank" rel="noopener"
+           class="btn-fill hidden sm:inline-flex items-center gap-2 bg-espresso text-offwhite text-[11px] tracking-[.2em] font-semibold px-6 py-3.5">
+          AGENDAR
+        </a>
+        <button id="menuBtn" type="button" class="lg:hidden grid place-items-center w-10 h-10 border border-bege text-espresso"
+                aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- MENU MOBILE -->
+<div id="mobileMenu" class="fixed inset-0 z-[99] bg-offwhite lg:hidden" role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="h-full flex flex-col justify-between px-6 pt-28 pb-10">
+    <nav class="flex flex-col gap-1" aria-label="Navegação mobile">
+      <a href="#inicio" class="mnav font-display text-4xl text-espresso py-3 border-b border-cream">Início</a>
+      <a href="#layara" class="mnav font-display text-4xl text-espresso py-3 border-b border-cream">Layara</a>
+      <a href="#procedimentos" class="mnav font-display text-4xl text-espresso py-3 border-b border-cream">Procedimentos</a>
+      <a href="#resultados" class="mnav font-display text-4xl text-espresso py-3 border-b border-cream">Resultados</a>
+      <a href="#localizacao" class="mnav font-display text-4xl text-espresso py-3 border-b border-cream">Localização</a>
+      <a href="#faq" class="mnav font-display text-4xl text-espresso py-3 border-b border-cream">FAQ</a>
+    </nav>
+    <div class="space-y-4">
+      <a id="ctaMenu" href="#" target="_blank" rel="noopener"
+         class="flex items-center justify-center gap-2 w-full bg-espresso text-offwhite text-xs tracking-[.2em] font-semibold py-5">
+         AGENDAR ATENDIMENTO
+      </a>
+      <a id="igMenu" href="#" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 text-[12px] tracking-[.16em] text-taupe">
+        <i data-lucide="instagram" class="w-4 h-4"></i> @layaraoliver
+      </a>
+    </div>
+  </div>
+</div>
+
+<main id="conteudo">
+
+<!-- ============================ HERO ============================ -->
+<section id="inicio" class="relative pt-32 pb-16 sm:pt-40 lg:pt-44 lg:pb-24 overflow-hidden">
+  <!-- linha vertical decorativa -->
+  <div class="hidden lg:block absolute left-1/2 top-0 bottom-0 w-px bg-cream" aria-hidden="true"></div>
+
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+      <!-- Coluna de texto -->
+      <div class="lg:col-span-7">
+        <p class="fade-up eyebrow" style="--d:120ms">Sobrancelhas • Nanopigmentação • Laser</p>
+
+        <h1 class="mt-6 font-display font-light text-espresso leading-[.95]" style="font-size:clamp(3rem,10.5vw,7.2rem)">
+          <span class="mask" style="--d:220ms"><span>Realce sua</span></span>
+          <span class="mask" style="--d:340ms"><span class="italic text-brown">beleza natural.</span></span>
+        </h1>
+
+        <p class="fade-up mt-7 max-w-xl text-[15px] sm:text-base leading-relaxed text-taupe" style="--d:520ms">
+          Sobrancelhas, dermopigmentação e remoção a laser com técnica, naturalidade e atendimento individualizado.
+        </p>
+
+        <div class="fade-up mt-7 flex items-center gap-4" style="--d:600ms">
+          <span class="w-10 h-px bg-champagne"></span>
+          <p class="font-display italic text-lg sm:text-xl text-espresso">Há 12 anos elevando autoestima através do olhar.</p>
+        </div>
+
+        <div class="fade-up mt-9 flex flex-col sm:flex-row gap-3 sm:gap-4" style="--d:680ms">
+          <a id="ctaHero" href="#" target="_blank" rel="noopener"
+             class="btn-fill inline-flex items-center justify-center gap-3 bg-espresso text-offwhite text-[11px] tracking-[.2em] font-semibold px-8 py-5">
+            AGENDAR ATENDIMENTO <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="#procedimentos"
+             class="inline-flex items-center justify-center gap-3 border border-bege text-espresso text-[11px] tracking-[.2em] font-semibold px-8 py-5 hover:border-champagne transition-colors">
+            CONHECER PROCEDIMENTOS
+          </a>
+        </div>
+
+        <!-- Indicadores -->
+        <div class="fade-up mt-12 grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-7 border-t border-cream pt-8" style="--d:760ms">
+          <div>
+            <p class="font-display text-4xl text-espresso leading-none"><span data-count="12">0</span></p>
+            <p class="mt-2 text-[10px] tracking-[.2em] text-taupe uppercase font-semibold">Anos de atuação</p>
+          </div>
+          <div>
+            <p class="font-display text-4xl text-espresso leading-none flex items-baseline gap-1">
+              <span data-count="5" data-decimals="1">0,0</span>
+              <i data-lucide="star" class="w-4 h-4 text-champagne" style="fill:currentColor"></i>
+            </p>
+            <p class="mt-2 text-[10px] tracking-[.2em] text-taupe uppercase font-semibold">Google</p>
+          </div>
+          <div>
+            <p class="font-display text-4xl text-espresso leading-none"><span data-count="103">0</span></p>
+            <p class="mt-2 text-[10px] tracking-[.2em] text-taupe uppercase font-semibold">Avaliações</p>
+          </div>
+          <div>
+            <p class="font-display text-2xl sm:text-[1.65rem] text-espresso leading-tight">João&nbsp;Pessoa<br>&amp;&nbsp;Natal</p>
+            <p class="mt-2 text-[10px] tracking-[.2em] text-taupe uppercase font-semibold">Atendimento</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Coluna de imagem -->
+      <div class="lg:col-span-5 relative">
+        <div class="fade-up relative" style="--d:420ms">
+          <span class="hidden lg:block absolute -left-10 top-0 font-display text-6xl text-cream leading-none select-none" aria-hidden="true">01</span>
+          <span class="hidden lg:block absolute -left-8 bottom-2 vertical text-[10px] tracking-[.32em] text-taupe uppercase font-semibold" aria-hidden="true">Beauty Expert</span>
+
+          <!-- SUBSTITUIR PELA FOTO OFICIAL DE LAYARA (retrato editorial, 900x1200) -->
+          <div class="media aspect-[4/5] sm:aspect-[3/4] lg:aspect-[4/5]" id="heroMedia"></div>
+
+          <div class="absolute -bottom-4 -right-2 sm:-right-4 bg-offwhite border border-cream px-5 py-4">
+            <p class="text-[9px] tracking-[.26em] text-taupe uppercase font-semibold">Dermopigmentação</p>
+            <p class="font-display text-lg text-espresso leading-tight mt-1">Naturalidade<br>em cada traço</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee border-y border-cream py-5 bg-ivory" aria-hidden="true">
+  <div class="marquee__track">
+    <span class="font-display text-2xl sm:text-3xl text-taupe/80 tracking-wide">Sobrancelhas &nbsp;·&nbsp; Dermopigmentação &nbsp;·&nbsp; Brow Lamination &nbsp;·&nbsp; Lash Lifting &nbsp;·&nbsp; Lábios &nbsp;·&nbsp; Remoção a Laser &nbsp;·&nbsp;&nbsp;</span>
+    <span class="font-display text-2xl sm:text-3xl text-taupe/80 tracking-wide">Sobrancelhas &nbsp;·&nbsp; Dermopigmentação &nbsp;·&nbsp; Brow Lamination &nbsp;·&nbsp; Lash Lifting &nbsp;·&nbsp; Lábios &nbsp;·&nbsp; Remoção a Laser &nbsp;·&nbsp;&nbsp;</span>
+  </div>
+</div>
+
+<!-- ============================ SOBRE LAYARA ============================ -->
+<section id="layara" class="py-20 sm:py-28 lg:py-36">
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+    <div class="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+
+      <div class="lg:col-span-5" data-reveal>
+        <!-- SUBSTITUIR PELA FOTO OFICIAL DE LAYARA (trabalhando ou retrato, 800x1000) -->
+        <div class="media aspect-[4/5]" id="aboutMedia"></div>
+        <div class="mt-4 flex items-center gap-3">
+          <span class="w-8 h-px bg-champagne"></span>
+          <p class="text-[10px] tracking-[.24em] text-taupe uppercase font-semibold">Miramar · João Pessoa</p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 lg:pl-6">
+        <p class="eyebrow" data-reveal>Behind the technique</p>
+        <h2 class="mt-5 font-display font-light leading-[1.02] text-espresso" style="font-size:clamp(2.4rem,5.6vw,4rem);--d:80ms" data-reveal>
+          Técnica, experiência<br><span class="italic text-brown">e naturalidade.</span>
+        </h2>
+
+        <p class="mt-7 max-w-2xl text-[15px] sm:text-base leading-relaxed text-taupe" data-reveal style="--d:140ms">
+          Layara Oliver atua há 12 anos no segmento da beleza, com foco em dermopigmentação, sobrancelhas e remoção a laser.
+          Seu trabalho tem como proposta realçar características individuais através de técnicas voltadas à naturalidade e à harmonia.
+        </p>
+
+        <div class="mt-12 grid sm:grid-cols-2 gap-x-10 gap-y-9">
+          <div data-reveal style="--d:80ms">
+            <p class="font-display text-3xl text-espresso leading-none">12 anos</p>
+            <p class="mt-2 text-sm text-taupe leading-relaxed">Elevando autoestima através do olhar.</p>
+          </div>
+          <div data-reveal style="--d:160ms">
+            <p class="font-display text-3xl text-espresso leading-none">João Pessoa</p>
+            <p class="mt-2 text-sm text-taupe leading-relaxed">Atendimento no bairro Miramar.</p>
+          </div>
+          <div data-reveal style="--d:240ms">
+            <p class="font-display text-3xl text-espresso leading-none">Natal</p>
+            <p class="mt-2 text-sm text-taupe leading-relaxed">Atendimento também na capital potiguar.</p>
+          </div>
+          <div data-reveal style="--d:320ms">
+            <p class="font-display text-3xl text-espresso leading-none">Especialidades</p>
+            <p class="mt-2 text-sm text-taupe leading-relaxed">Dermopigmentação e remoção a laser.</p>
+          </div>
+        </div>
+
+        <a id="igAbout" href="#" target="_blank" rel="noopener" data-reveal style="--d:380ms"
+           class="mt-11 inline-flex items-center gap-3 border-b border-espresso pb-2 text-[11px] tracking-[.2em] font-semibold text-espresso hover:border-champagne hover:text-brown transition-colors">
+          CONHECER MEU TRABALHO <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================ PROCEDIMENTOS ============================ -->
+<section id="procedimentos" class="py-14 sm:py-20 lg:py-24 bg-ivory">
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-5">
+      <div>
+        <p class="eyebrow" data-reveal>Serviços</p>
+        <h2 class="mt-4 font-display font-light leading-[1.02] text-espresso" style="font-size:clamp(2rem,4.6vw,3.2rem)" data-reveal>
+          Cada detalhe pensado<br>para valorizar <span class="italic text-brown">aquilo que já é seu.</span>
+        </h2>
+      </div>
+      <p class="max-w-xs text-sm leading-relaxed text-taupe" data-reveal style="--d:120ms">
+        Os procedimentos e a indicação são definidos a partir de uma avaliação individualizada.
+      </p>
+    </div>
+
+    <!-- Filtros -->
+    <div class="mt-7 flex flex-wrap gap-2" role="group" aria-label="Filtrar procedimentos" data-reveal>
+      <button type="button" class="chip filter-proc border border-bege text-[10px] sm:text-[11px] tracking-[.14em] font-semibold uppercase px-4 py-2.5 text-brown" data-filter="all" aria-pressed="true">Todos</button>
+      <button type="button" class="chip filter-proc border border-bege text-[10px] sm:text-[11px] tracking-[.14em] font-semibold uppercase px-4 py-2.5 text-brown" data-filter="sobrancelhas" aria-pressed="false">Sobrancelhas</button>
+      <button type="button" class="chip filter-proc border border-bege text-[10px] sm:text-[11px] tracking-[.14em] font-semibold uppercase px-4 py-2.5 text-brown" data-filter="labios" aria-pressed="false">Lábios</button>
+      <button type="button" class="chip filter-proc border border-bege text-[10px] sm:text-[11px] tracking-[.14em] font-semibold uppercase px-4 py-2.5 text-brown" data-filter="olhar" aria-pressed="false">Olhar</button>
+      <button type="button" class="chip filter-proc border border-bege text-[10px] sm:text-[11px] tracking-[.14em] font-semibold uppercase px-4 py-2.5 text-brown" data-filter="laser" aria-pressed="false">Laser</button>
+    </div>
+
+    <!-- Grade editorial -->
+    <div id="proceduresGrid" class="mt-7 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4" aria-live="polite"></div>
+
+    <p class="mt-6 text-xs text-taupe">Valores e disponibilidade são informados durante o atendimento pelo WhatsApp.</p>
+  </div>
+</section>
+
+<!-- ============================ PROVA SOCIAL ============================ -->
+<section class="py-20 sm:py-28 lg:py-32">
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+    <div class="grid lg:grid-cols-12 gap-12 items-center">
+
+      <div class="lg:col-span-5">
+        <p class="eyebrow" data-reveal>Experiência de quem já conhece</p>
+        <h2 class="mt-5 font-display font-light leading-[1.02] text-espresso" style="font-size:clamp(2.4rem,5.6vw,3.8rem)" data-reveal>
+          Mais que estética,<br><span class="italic text-brown">uma experiência.</span>
+        </h2>
+
+        <div class="mt-10 flex items-end gap-8" data-reveal style="--d:120ms">
+          <div>
+            <div class="flex items-center gap-2">
+              <p class="font-display text-6xl text-espresso leading-none">5,0</p>
+              <i data-lucide="star" class="w-6 h-6 text-champagne" style="fill:currentColor"></i>
+            </div>
+            <p class="mt-2 text-[10px] tracking-[.22em] text-taupe uppercase font-semibold">Avaliação no Google</p>
+          </div>
+          <div class="pb-1">
+            <p class="font-display text-4xl text-espresso leading-none">103</p>
+            <p class="mt-2 text-[10px] tracking-[.22em] text-taupe uppercase font-semibold">Avaliações</p>
+          </div>
+        </div>
+
+        <a href="https://www.google.com/search?q=Layara+Oliver+micropigmenta%C3%A7%C3%A3o+Jo%C3%A3o+Pessoa" target="_blank" rel="noopener"
+           data-reveal style="--d:200ms"
+           class="mt-9 inline-flex items-center gap-3 border-b border-espresso pb-2 text-[11px] tracking-[.2em] font-semibold text-espresso hover:border-champagne hover:text-brown transition-colors">
+          VER AVALIAÇÕES NO GOOGLE <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+
+      <!-- Depoimentos: placeholders para colar as avaliações reais autorizadas -->
+      <div class="lg:col-span-7 grid sm:grid-cols-3 gap-4">
+        <!-- SUBSTITUIR PELO TEXTO EXATO DA AVALIAÇÃO REAL DO GOOGLE -->
+        <div class="border border-cream bg-ivory p-6 flex flex-col justify-between min-h-[190px]" data-reveal style="--d:80ms">
+          <i data-lucide="quote" class="w-5 h-5 text-champagne"></i>
+          <div>
+            <p class="text-[11px] tracking-[.16em] text-taupe uppercase font-semibold leading-relaxed">Inserir avaliação real do Google</p>
+            <p class="mt-3 text-xs text-taupe">Referência de cliente sobre o trabalho na cidade.</p>
+          </div>
+        </div>
+        <div class="border border-cream bg-ivory p-6 flex flex-col justify-between min-h-[190px]" data-reveal style="--d:160ms">
+          <i data-lucide="quote" class="w-5 h-5 text-champagne"></i>
+          <div>
+            <p class="text-[11px] tracking-[.16em] text-taupe uppercase font-semibold leading-relaxed">Inserir avaliação real do Google</p>
+            <p class="mt-3 text-xs text-taupe">Referência de cliente sobre Brow Lamination.</p>
+          </div>
+        </div>
+        <div class="border border-cream bg-ivory p-6 flex flex-col justify-between min-h-[190px]" data-reveal style="--d:240ms">
+          <i data-lucide="quote" class="w-5 h-5 text-champagne"></i>
+          <div>
+            <p class="text-[11px] tracking-[.16em] text-taupe uppercase font-semibold leading-relaxed">Inserir avaliação real do Google</p>
+            <p class="mt-3 text-xs text-taupe">Referência de cliente sobre ambiente e atendimento.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================ RESULTADOS ============================ -->
+<section id="resultados" class="py-20 sm:py-28 lg:py-32 bg-ivory">
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+
+    <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8">
+      <div>
+        <p class="eyebrow" data-reveal>Portfólio</p>
+        <h2 class="mt-5 font-display font-light leading-[1.02] text-espresso" style="font-size:clamp(2.4rem,5.6vw,4rem)" data-reveal>
+          Resultados que respeitam<br><span class="italic text-brown">a sua individualidade.</span>
+        </h2>
+      </div>
+
+      <div class="flex flex-wrap gap-2.5" role="group" aria-label="Filtrar resultados" data-reveal>
+        <button type="button" class="chip filter-port border border-bege text-[11px] tracking-[.16em] font-semibold uppercase px-4 py-2.5 text-brown" data-filter="all" aria-pressed="true">Todos</button>
+        <button type="button" class="chip filter-port border border-bege text-[11px] tracking-[.16em] font-semibold uppercase px-4 py-2.5 text-brown" data-filter="sobrancelhas" aria-pressed="false">Sobrancelhas</button>
+        <button type="button" class="chip filter-port border border-bege text-[11px] tracking-[.16em] font-semibold uppercase px-4 py-2.5 text-brown" data-filter="labios" aria-pressed="false">Lábios</button>
+        <button type="button" class="chip filter-port border border-bege text-[11px] tracking-[.16em] font-semibold uppercase px-4 py-2.5 text-brown" data-filter="laser" aria-pressed="false">Laser</button>
+        <button type="button" class="chip filter-port border border-bege text-[11px] tracking-[.16em] font-semibold uppercase px-4 py-2.5 text-brown" data-filter="olhar" aria-pressed="false">Olhar</button>
+      </div>
+    </div>
+
+    <!-- SUBSTITUIR PELAS FOTOS REAIS DE RESULTADOS AUTORIZADOS -->
+    <div id="portfolioGrid" class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ============================ EXPERIÊNCIA ============================ -->
+<section class="py-20 sm:py-28 lg:py-32">
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+
+      <div class="lg:col-span-4">
+        <p class="eyebrow" data-reveal>O espaço</p>
+        <h2 class="mt-5 font-display font-light leading-[1.02] text-espresso" style="font-size:clamp(2.2rem,5vw,3.4rem)" data-reveal>
+          Cada detalhe <span class="italic text-brown">importa.</span>
+        </h2>
+        <p class="mt-6 text-[15px] leading-relaxed text-taupe" data-reveal style="--d:120ms">
+          Um espaço pensado para proporcionar uma experiência de cuidado, conforto e atenção em cada atendimento.
+        </p>
+      </div>
+
+      <!-- SUBSTITUIR PELAS FOTOS REAIS DO ESPAÇO -->
+      <div class="lg:col-span-8 grid grid-cols-2 sm:grid-cols-3 gap-4">
+        <div class="media aspect-[3/4] sm:aspect-[4/5] sm:mt-8" data-reveal style="--d:80ms" data-ph="Inserir foto do ambiente"></div>
+        <div class="media aspect-[3/4] sm:aspect-[4/5]" data-reveal style="--d:180ms" data-ph="Inserir foto da recepção"></div>
+        <div class="media aspect-[3/4] sm:aspect-[4/5] col-span-2 sm:col-span-1 sm:mt-8" data-reveal style="--d:280ms" data-ph="Inserir foto do atendimento"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CTA ============================ -->
+<section class="bg-espresso text-offwhite py-20 sm:py-28 lg:py-32 relative overflow-hidden">
+  <div class="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-champagne to-transparent" aria-hidden="true"></div>
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12 text-center">
+    <p class="text-[10px] tracking-[.32em] uppercase font-semibold text-champagne" data-reveal>Sua beleza, sua essência.</p>
+    <h2 class="mt-7 font-display font-light leading-[1.02]" style="font-size:clamp(2.5rem,7vw,5rem);--d:100ms" data-reveal>
+      Pronta para realçar<br><span class="italic text-bege">o que já é seu?</span>
+    </h2>
+    <div class="mt-11" data-reveal style="--d:200ms">
+      <a id="ctaCentral" href="#" target="_blank" rel="noopener"
+         class="group inline-flex items-center gap-4 bg-offwhite text-espresso text-[11px] tracking-[.22em] font-semibold px-10 py-6 hover:bg-champagne hover:text-offwhite transition-colors duration-500">
+        AGENDAR ATENDIMENTO
+        <i data-lucide="arrow-right" class="w-4 h-4 transition-transform duration-500 group-hover:translate-x-1"></i>
+      </a>
+    </div>
+    <p class="mt-8 text-sm text-bege/80" data-reveal style="--d:280ms">Atendimento em João Pessoa e Natal.</p>
+  </div>
+</section>
+
+<!-- ============================ LOCALIZAÇÕES ============================ -->
+<section id="localizacao" class="py-20 sm:py-28 lg:py-32">
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+
+    <p class="eyebrow" data-reveal>Localização</p>
+    <h2 class="mt-5 font-display font-light leading-[1.02] text-espresso" style="font-size:clamp(2.4rem,5.6vw,4rem)" data-reveal>
+      Onde encontrar <span class="italic text-brown">Layara</span>
+    </h2>
+
+    <div class="mt-14 grid lg:grid-cols-2 gap-6 lg:gap-8">
+
+      <!-- João Pessoa -->
+      <article class="border border-cream bg-ivory" data-reveal>
+        <div class="p-8 sm:p-10">
+          <div class="flex items-center gap-3">
+            <span class="w-6 h-px bg-champagne"></span>
+            <p class="text-[10px] tracking-[.26em] uppercase font-semibold text-taupe">Paraíba</p>
+          </div>
+          <h3 class="mt-4 font-display text-4xl text-espresso">João Pessoa</h3>
+          <address class="mt-5 not-italic text-[15px] leading-relaxed text-taupe">
+            R. Antônio Rabelo Júnior, 170<br>
+            6º andar – Sala 608<br>
+            Miramar – João Pessoa – PB<br>
+            CEP 58032-090
+          </address>
+          <div class="mt-7 flex flex-wrap gap-3">
+            <a id="mapsBtn" href="#" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-2 border border-espresso text-espresso text-[11px] tracking-[.18em] font-semibold px-6 py-4 hover:bg-espresso hover:text-offwhite transition-colors">
+              <i data-lucide="map-pin" class="w-4 h-4"></i> ABRIR NO GOOGLE MAPS
+            </a>
+            <a id="waJP" href="#" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-2 text-[11px] tracking-[.18em] font-semibold text-taupe hover:text-espresso px-2 py-4 transition-colors">
+              FALAR NO WHATSAPP
+            </a>
+          </div>
+        </div>
+        <div class="border-t border-cream">
+          <iframe title="Mapa do endereço em João Pessoa" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            class="w-full h-[260px] grayscale-[35%] contrast-[.95]"
+            src="https://www.google.com/maps?q=R.%20Ant%C3%B4nio%20Rabelo%20J%C3%BAnior%2C%20170%2C%20Miramar%2C%20Jo%C3%A3o%20Pessoa%20-%20PB%2C%2058032-090&output=embed"></iframe>
+        </div>
+      </article>
+
+      <!-- Natal -->
+      <article class="border border-cream bg-ivory flex flex-col" data-reveal style="--d:140ms">
+        <div class="p-8 sm:p-10 flex-1 flex flex-col">
+          <div class="flex items-center gap-3">
+            <span class="w-6 h-px bg-champagne"></span>
+            <p class="text-[10px] tracking-[.26em] uppercase font-semibold text-taupe">Rio Grande do Norte</p>
+          </div>
+          <h3 class="mt-4 font-display text-4xl text-espresso">Natal</h3>
+          <p class="mt-5 text-[15px] leading-relaxed text-taupe max-w-sm">
+            Atendimento também disponível em Natal – RN. O endereço e as datas de agenda são informados diretamente pelo WhatsApp.
+          </p>
+          <div class="mt-auto pt-9">
+            <a id="waNatal" href="#" target="_blank" rel="noopener"
+               class="btn-fill inline-flex items-center gap-3 bg-espresso text-offwhite text-[11px] tracking-[.18em] font-semibold px-7 py-5">
+              CONSULTAR ENDEREÇO E DISPONIBILIDADE <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+        <div class="border-t border-cream p-8 sm:p-10 grid grid-cols-2 gap-6">
+          <div>
+            <p class="text-[10px] tracking-[.22em] uppercase font-semibold text-taupe">WhatsApp</p>
+            <p class="mt-2 font-display text-2xl text-espresso">(83) 98188-8023</p>
+          </div>
+          <div>
+            <p class="text-[10px] tracking-[.22em] uppercase font-semibold text-taupe">Instagram</p>
+            <p class="mt-2 font-display text-2xl text-espresso">@layaraoliver</p>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FAQ ============================ -->
+<section id="faq" class="py-20 sm:py-28 lg:py-32 bg-ivory">
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16">
+
+      <div class="lg:col-span-4">
+        <p class="eyebrow" data-reveal>Perguntas frequentes</p>
+        <h2 class="mt-5 font-display font-light leading-[1.02] text-espresso" style="font-size:clamp(2.2rem,5vw,3.4rem)" data-reveal>
+          Dúvidas antes<br><span class="italic text-brown">do primeiro contato.</span>
+        </h2>
+        <p class="mt-6 text-sm leading-relaxed text-taupe" data-reveal style="--d:120ms">
+          Não encontrou o que procurava? Fale diretamente com a Layara pelo WhatsApp.
+        </p>
+      </div>
+
+      <div class="lg:col-span-8" id="faqList"></div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CONTATO ============================ -->
+<section id="contato" class="py-20 sm:py-28 lg:py-32">
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+
+      <div class="lg:col-span-5">
+        <p class="eyebrow" data-reveal>Contato</p>
+        <h2 class="mt-5 font-display font-light leading-[1.02] text-espresso" style="font-size:clamp(2.2rem,5vw,3.4rem)" data-reveal>
+          Vamos encontrar o<br><span class="italic text-brown">atendimento ideal para você.</span>
+        </h2>
+        <p class="mt-6 text-[15px] leading-relaxed text-taupe max-w-md" data-reveal style="--d:120ms">
+          Preencha os campos e a conversa continua no WhatsApp, já com as suas informações.
+        </p>
+      </div>
+
+      <div class="lg:col-span-7">
+        <form id="interestForm" class="border border-cream bg-ivory p-7 sm:p-10 grid sm:grid-cols-2 gap-6" novalidate data-reveal>
+          <div class="sm:col-span-2">
+            <label for="fNome" class="block text-[10px] tracking-[.22em] uppercase font-semibold text-taupe">Nome</label>
+            <input id="fNome" name="nome" type="text" autocomplete="name" required
+              class="mt-3 w-full bg-transparent border-b border-bege py-3 text-espresso placeholder:text-taupe/60 focus:border-champagne outline-none transition-colors"
+              placeholder="Como você se chama">
+            <p id="fNomeErr" class="mt-2 text-xs text-brown hidden">Informe seu nome para continuar.</p>
+          </div>
+
+          <div>
+            <label for="fCidade" class="block text-[10px] tracking-[.22em] uppercase font-semibold text-taupe">Cidade</label>
+            <select id="fCidade" name="cidade"
+              class="mt-3 w-full bg-transparent border-b border-bege py-3 text-espresso focus:border-champagne outline-none transition-colors">
+              <option value="João Pessoa">João Pessoa</option>
+              <option value="Natal">Natal</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="fProcedimento" class="block text-[10px] tracking-[.22em] uppercase font-semibold text-taupe">Procedimento</label>
+            <select id="fProcedimento" name="procedimento"
+              class="mt-3 w-full bg-transparent border-b border-bege py-3 text-espresso focus:border-champagne outline-none transition-colors"></select>
+          </div>
+
+          <div class="sm:col-span-2">
+            <label for="fMensagem" class="block text-[10px] tracking-[.22em] uppercase font-semibold text-taupe">Mensagem (opcional)</label>
+            <textarea id="fMensagem" name="mensagem" rows="3"
+              class="mt-3 w-full bg-transparent border-b border-bege py-3 text-espresso placeholder:text-taupe/60 focus:border-champagne outline-none transition-colors resize-none"
+              placeholder="Conte o que você gostaria de saber"></textarea>
+          </div>
+
+          <div class="sm:col-span-2 flex flex-col sm:flex-row sm:items-center gap-5 pt-2">
+            <button type="submit"
+              class="btn-fill inline-flex items-center justify-center gap-3 bg-espresso text-offwhite text-[11px] tracking-[.2em] font-semibold px-8 py-5">
+              CONTINUAR PELO WHATSAPP <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </button>
+            <p class="text-xs text-taupe leading-relaxed">Nenhum dado é armazenado: a mensagem é montada e aberta no seu WhatsApp.</p>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================ INSTAGRAM ============================ -->
+<section class="py-12 sm:py-16 bg-ivory">
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+
+    <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-4">
+      <div class="flex items-baseline gap-4">
+        <p class="eyebrow hidden sm:block" data-reveal>Follow the journey</p>
+        <h2 class="font-display font-light text-espresso" style="font-size:clamp(1.7rem,4vw,2.4rem)" data-reveal>@layaraoliver</h2>
+      </div>
+      <a id="igSection" href="#" target="_blank" rel="noopener" data-reveal style="--d:120ms"
+         class="inline-flex items-center gap-2.5 border border-espresso text-espresso text-[10px] tracking-[.18em] font-semibold px-5 py-3 hover:bg-espresso hover:text-offwhite transition-colors">
+        <i data-lucide="instagram" class="w-4 h-4"></i> SEGUIR NO INSTAGRAM
+      </a>
+    </div>
+
+    <!-- SUBSTITUIR PELAS FOTOS OFICIAIS DO INSTAGRAM -->
+    <div class="mt-7 grid grid-cols-3 lg:grid-cols-6 gap-2">
+      <div class="media aspect-square" data-reveal style="--d:40ms"  data-ph="Post 01"></div>
+      <div class="media aspect-square" data-reveal style="--d:90ms"  data-ph="Post 02"></div>
+      <div class="media aspect-square" data-reveal style="--d:140ms" data-ph="Post 03"></div>
+      <div class="media aspect-square" data-reveal style="--d:190ms" data-ph="Post 04"></div>
+      <div class="media aspect-square" data-reveal style="--d:240ms" data-ph="Post 05"></div>
+      <div class="media aspect-square" data-reveal style="--d:290ms" data-ph="Post 06"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="bg-charcoal text-offwhite pt-20 pb-10">
+  <div class="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-12">
+    <div class="grid lg:grid-cols-12 gap-12 pb-14 border-b border-white/10">
+
+      <div class="lg:col-span-5">
+        <p class="font-display text-3xl tracking-[.16em]">LAYARA OLIVER</p>
+        <p class="mt-3 text-[10px] tracking-[.28em] uppercase text-bege/70 font-semibold">Nanopigmentação • Dermopigmentação • Laser</p>
+        <p class="mt-8 font-display italic text-2xl text-bege">Naturalidade em cada detalhe.</p>
+        <div class="mt-8 flex items-center gap-3">
+          <a id="igFooter" href="#" target="_blank" rel="noopener" aria-label="Instagram"
+             class="grid place-items-center w-11 h-11 border border-white/15 hover:border-champagne hover:text-champagne transition-colors">
+            <i data-lucide="instagram" class="w-[18px] h-[18px]"></i>
+          </a>
+          <a id="fbFooter" href="#" target="_blank" rel="noopener" aria-label="Facebook"
+             class="grid place-items-center w-11 h-11 border border-white/15 hover:border-champagne hover:text-champagne transition-colors">
+            <i data-lucide="facebook" class="w-[18px] h-[18px]"></i>
+          </a>
+          <a id="waFooter" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"
+             class="grid place-items-center w-11 h-11 border border-white/15 hover:border-champagne hover:text-champagne transition-colors">
+            <i data-lucide="message-circle" class="w-[18px] h-[18px]"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-3">
+        <p class="text-[10px] tracking-[.24em] uppercase text-champagne font-semibold">Navegação</p>
+        <ul class="mt-6 space-y-3 text-sm text-bege/80">
+          <li><a href="#procedimentos" class="ulink hover:text-offwhite transition-colors">Procedimentos</a></li>
+          <li><a href="#resultados" class="ulink hover:text-offwhite transition-colors">Resultados</a></li>
+          <li><a href="#localizacao" class="ulink hover:text-offwhite transition-colors">Localização</a></li>
+          <li><a href="#faq" class="ulink hover:text-offwhite transition-colors">FAQ</a></li>
+          <li><a href="#contato" class="ulink hover:text-offwhite transition-colors">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-4">
+        <p class="text-[10px] tracking-[.24em] uppercase text-champagne font-semibold">João Pessoa</p>
+        <address class="mt-6 not-italic text-sm leading-relaxed text-bege/80">
+          R. Antônio Rabelo Júnior, 170<br>
+          6º andar – Sala 608 – Miramar<br>
+          João Pessoa – PB, 58032-090
+        </address>
+        <p class="mt-6 text-sm text-bege/80">(83) 98188-8023</p>
+        <p class="mt-6 text-[10px] tracking-[.24em] uppercase text-bege/60 font-semibold">João Pessoa • Natal</p>
+      </div>
+
+    </div>
+
+    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-bege/50">
+      <p>© <span id="year">2026</span> Layara Oliver. Todos os direitos reservados.</p>
+      <p>Beleza realçada, não transformada.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================ MODAIS ============================ -->
+<div id="modal" class="fixed inset-0 z-[150] flex items-end sm:items-center justify-center p-0 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="absolute inset-0 bg-charcoal/55 backdrop-blur-sm" data-close></div>
+  <div class="panel relative w-full sm:max-w-3xl bg-offwhite max-h-[92vh] overflow-y-auto">
+    <button type="button" data-close aria-label="Fechar"
+      class="absolute top-4 right-4 z-10 grid place-items-center w-11 h-11 bg-offwhite/90 border border-cream text-espresso hover:border-champagne transition-colors">
+      <i data-lucide="x" class="w-5 h-5"></i>
+    </button>
+    <div class="grid sm:grid-cols-2">
+      <div class="media aspect-[4/3] sm:aspect-auto sm:min-h-[420px]" id="modalMedia"></div>
+      <div class="p-7 sm:p-10 flex flex-col">
+        <p id="modalCat" class="eyebrow"></p>
+        <h3 id="modalTitle" class="mt-4 font-display text-4xl leading-tight text-espresso"></h3>
+        <p id="modalDesc" class="mt-5 text-[15px] leading-relaxed text-taupe"></p>
+        <p class="mt-6 flex gap-3 text-xs leading-relaxed text-taupe border-t border-cream pt-6">
+          <i data-lucide="info" class="w-4 h-4 flex-none text-champagne mt-0.5"></i>
+          A indicação, o protocolo e os valores são definidos a partir de uma avaliação individualizada com a profissional.
+        </p>
+        <a id="modalCta" href="#" target="_blank" rel="noopener"
+           class="btn-fill mt-8 inline-flex items-center justify-center gap-3 bg-espresso text-offwhite text-[11px] tracking-[.18em] font-semibold px-7 py-5">
+          QUERO AGENDAR ESTE PROCEDIMENTO <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FLUTUANTES -->
+<a id="waFloat" href="#" target="_blank" rel="noopener"
+   class="float-in fixed bottom-5 right-4 sm:right-6 z-[120] inline-flex items-center gap-2.5 bg-[#25D366] text-white rounded-full shadow-lg shadow-black/15 pl-4 pr-5 py-3.5 sm:pl-5 sm:pr-6 sm:py-4 hover:brightness-105 transition-all"
+   aria-label="Agendar pelo WhatsApp">
+  <i data-lucide="message-circle" class="w-5 h-5"></i>
+  <span class="text-[11px] tracking-[.14em] font-semibold hidden sm:inline">AGENDAR PELO WHATSAPP</span>
+  <span class="text-[11px] tracking-[.14em] font-semibold sm:hidden">AGENDAR</span>
+</a>
+
+<button id="toTop" type="button" aria-label="Voltar ao topo"
+  class="float-in fixed bottom-24 sm:bottom-28 right-4 sm:right-6 z-[119] grid place-items-center w-11 h-11 bg-offwhite border border-bege text-espresso hover:border-champagne transition-colors">
+  <i data-lucide="arrow-up" class="w-4 h-4"></i>
+</button>
+
+<!-- ============================ SCHEMA.ORG ============================ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://layaraoliver.com.br/#website",
+      "url": "https://layaraoliver.com.br/",
+      "name": "Layara Oliver",
+      "inLanguage": "pt-BR"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://layaraoliver.com.br/#layara",
+      "name": "Layara Oliver",
+      "jobTitle": "Expert em Sobrancelhas e Remoção a Laser de Tatuagens e Micropigmentação",
+      "knowsAbout": ["Dermopigmentação", "Micropigmentação", "Sobrancelhas", "Brow Lamination", "Lash Lifting", "Remoção a laser"],
+      "sameAs": [
+        "https://www.instagram.com/layaraoliver/",
+        "https://www.facebook.com/Layaraolivermicropigmentacao7"
+      ]
+    },
+    {
+      "@type": "BeautySalon",
+      "@id": "https://layaraoliver.com.br/#business",
+      "name": "Layara Oliver",
+      "description": "Sobrancelhas, dermopigmentação, micropigmentação e remoção a laser em João Pessoa e Natal.",
+      "url": "https://layaraoliver.com.br/",
+      "telephone": "+5583981888023",
+      "founder": { "@id": "https://layaraoliver.com.br/#layara" },
+      "employee": { "@id": "https://layaraoliver.com.br/#layara" },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "R. Antônio Rabelo Júnior, 170, 6º andar, sala 608",
+        "addressLocality": "João Pessoa",
+        "addressRegion": "PB",
+        "postalCode": "58032-090",
+        "addressCountry": "BR"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "João Pessoa" },
+        { "@type": "City", "name": "Natal" }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "103",
+        "bestRating": "5"
+      },
+      "sameAs": [
+        "https://www.instagram.com/layaraoliver/",
+        "https://www.facebook.com/Layaraolivermicropigmentacao7"
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- ============================ JAVASCRIPT ============================ -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- DADOS CENTRALIZADOS ---------- */
+  const professional = {
+    name: 'Layara Oliver',
+    role: 'Expert em Sobrancelhas e Remoção a Laser de Tatuagens e Micropigmentação',
+    whatsapp: '5583981888023',
+    phoneLabel: '(83) 98188-8023',
+    instagram: 'https://www.instagram.com/layaraoliver/',
+    facebook: 'https://www.facebook.com/Layaraolivermicropigmentacao7',
+    experience: '12 anos',
+    cities: ['João Pessoa', 'Natal'],
+    address: 'R. Antônio Rabelo Júnior, 170, 6º andar, sala 608 – Miramar, João Pessoa – PB, 58032-090',
+    defaultMessage: 'Olá, Layara! Conheci seu trabalho pelo site e gostaria de agendar um atendimento.'
+  };
+
+  const wa = (msg) => 'https://wa.me/' + professional.whatsapp + '?text=' + encodeURIComponent(msg || professional.defaultMessage);
+  const mapsUrl = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(professional.address);
+
+  const categories = {
+    sobrancelhas: 'Sobrancelhas',
+    labios: 'Lábios',
+    olhar: 'Olhar',
+    laser: 'Laser'
+  };
+
+  /* image: deixe "" para manter o placeholder; informe o caminho da foto real para substituir */
+  const procedures = [
+    {
+      name: 'Dermopigmentação de Sobrancelhas',
+      category: 'sobrancelhas',
+      description: 'Procedimento voltado à definição e à valorização do desenho das sobrancelhas, respeitando os traços do rosto.',
+      image: '',
+      featured: true
+    },
+    {
+      name: 'Micropigmentação',
+      category: 'sobrancelhas',
+      description: 'Procedimento de micropigmentação disponível entre os atendimentos realizados por Layara.',
+      image: '',
+      featured: false
+    },
+    {
+      name: 'Brow Lamination',
+      category: 'sobrancelhas',
+      description: 'Técnica voltada ao alinhamento e à valorização dos fios naturais das sobrancelhas.',
+      image: '',
+      featured: false
+    },
+    {
+      name: 'Dermopigmentação Labial',
+      category: 'labios',
+      description: 'Procedimento de dermopigmentação voltado aos lábios, com foco em harmonia e naturalidade.',
+      image: '',
+      featured: false
+    },
+    {
+      name: 'Lash Lifting',
+      category: 'olhar',
+      description: 'Procedimento voltado à valorização da curvatura dos cílios naturais.',
+      image: '',
+      featured: false
+    },
+    {
+      name: 'Remoção de Micropigmentação a Laser',
+      category: 'laser',
+      description: 'Procedimento com tecnologia laser voltado ao processo gradual de remoção de pigmentos.',
+      image: '',
+      featured: true
+    },
+    {
+      name: 'Remoção de Tatuagem a Laser',
+      category: 'laser',
+      description: 'Procedimento com tecnologia laser voltado ao processo gradual de remoção de pigmentos da tatuagem.',
+      image: '',
+      featured: false
+    },
+    {
+      name: 'Procedimentos a Laser',
+      category: 'laser',
+      description: 'Atendimentos com tecnologia laser realizados conforme avaliação individualizada.',
+      image: '',
+      featured: false
+    }
+  ];
+  procedures.forEach(p => { p.whatsappMessage = 'Olá, Layara! Vim pelo site e gostaria de saber mais sobre ' + p.name + '.'; });
+
+  /* SUBSTITUIR image POR FOTOS REAIS DE RESULTADOS AUTORIZADOS */
+  const portfolio = [
+    { label: 'Inserir resultado real', category: 'sobrancelhas', image: '' },
+    { label: 'Inserir resultado real', category: 'labios',       image: '' },
+    { label: 'Inserir resultado real', category: 'olhar',        image: '' },
+    { label: 'Inserir resultado real', category: 'laser',        image: '' },
+    { label: 'Inserir resultado real', category: 'sobrancelhas', image: '' },
+    { label: 'Inserir resultado real', category: 'sobrancelhas', image: '' },
+    { label: 'Inserir resultado real', category: 'laser',        image: '' },
+    { label: 'Inserir resultado real', category: 'olhar',        image: '' }
+  ];
+
+  const faq = [
+    { q: 'Quais procedimentos a Layara realiza?', a: 'Entre os serviços divulgados estão dermopigmentação, cuidados relacionados às sobrancelhas, lábios, lash lifting, procedimentos de micropigmentação e remoção a laser de tatuagens e micropigmentações.' },
+    { q: 'Onde são realizados os atendimentos?', a: 'Há atendimento divulgado em João Pessoa – PB e Natal – RN.' },
+    { q: 'Onde fica o espaço em João Pessoa?', a: 'R. Antônio Rabelo Júnior, 170, 6º andar, sala 608, Miramar, João Pessoa – PB.' },
+    { q: 'Como posso agendar?', a: 'O atendimento pode ser solicitado diretamente pelo WhatsApp.' },
+    { q: 'Quantas sessões são necessárias para remover uma tatuagem?', a: 'A quantidade de sessões pode variar conforme cada caso. É necessário conversar com a profissional para obter informações relacionadas à avaliação individual.' },
+    { q: 'A remoção a laser elimina completamente a tatuagem?', a: 'Os resultados podem variar de acordo com diferentes características. A avaliação profissional é importante para orientar cada caso.' },
+    { q: 'Como saber qual técnica de sobrancelha é ideal para mim?', a: 'A escolha deve considerar características individuais e a avaliação realizada pela profissional.' },
+    { q: 'Como acompanho os trabalhos da Layara?', a: 'Pelo Instagram oficial @layaraoliver.' }
+  ];
+
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $  = (s, c) => (c || document).querySelector(s);
+  const $$ = (s, c) => Array.from((c || document).querySelectorAll(s));
+  const esc = (s) => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+  /* ---------- MÍDIA: imagem real ou placeholder premium ---------- */
+  function mediaHTML(src, alt, label) {
+    if (src) return '<img src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy" decoding="async" width="800" height="1000">';
+    return '<div class="ph"><span class="ph-mark"></span><span class="ph-label">' + esc(label) + '</span></div>';
+  }
+
+  /* ---------- LINKS GLOBAIS ---------- */
+  function bindLinks() {
+    ['ctaHeader','ctaMenu','ctaHero','ctaCentral','waFloat','waFooter'].forEach(id => {
+      const el = document.getElementById(id); if (el) el.href = wa();
+    });
+    ['igHeader','igMenu','igAbout','igSection','igFooter'].forEach(id => {
+      const el = document.getElementById(id); if (el) el.href = professional.instagram;
+    });
+    const fb = $('#fbFooter'); if (fb) fb.href = professional.facebook;
+    const maps = $('#mapsBtn'); if (maps) maps.href = mapsUrl;
+    const jp = $('#waJP'); if (jp) jp.href = wa('Olá, Layara! Vim pelo site e gostaria de agendar um atendimento em João Pessoa.');
+    const nt = $('#waNatal'); if (nt) nt.href = wa('Olá, Layara! Vim pelo site e gostaria de saber o endereço e a disponibilidade de agenda em Natal.');
+    $('#year').textContent = new Date().getFullYear();
+  }
+
+  /* ---------- PLACEHOLDERS ESTÁTICOS ---------- */
+  function fillStaticMedia() {
+    const hero = $('#heroMedia');
+    if (hero) hero.innerHTML = mediaHTML('', 'Retrato de Layara Oliver', 'Inserir foto oficial de Layara');
+    const about = $('#aboutMedia');
+    if (about) about.innerHTML = mediaHTML('', 'Layara Oliver em atendimento', 'Inserir foto oficial de Layara');
+    $$('[data-ph]').forEach(el => { el.innerHTML = mediaHTML('', el.getAttribute('data-ph'), el.getAttribute('data-ph')); });
+  }
+
+  /* ---------- PROCEDIMENTOS ---------- */
+  function renderProcedures(filter) {
+    const grid = $('#proceduresGrid');
+    const list = procedures.filter(p => filter === 'all' || p.category === filter);
+    grid.innerHTML = list.map((p, i) =>
+      '<article class="card group border border-cream bg-offwhite flex flex-col" data-reveal style="--d:' + (i * 60) + 'ms">' +
+        '<div class="media aspect-[4/3]">' +
+          mediaHTML(p.image, p.name, 'Inserir foto — ' + p.name) +
+        '</div>' +
+        '<div class="p-4 sm:p-5 flex flex-col flex-1">' +
+          '<p class="eyebrow text-[9px]">' + esc(categories[p.category]) + '</p>' +
+          '<h3 class="mt-2 font-display text-[1.15rem] sm:text-[1.35rem] leading-[1.15] text-espresso">' + esc(p.name) + '</h3>' +
+          '<p class="clamp2 mt-2 hidden sm:block text-[13px] leading-snug text-taupe">' + esc(p.description) + '</p>' +
+          '<div class="mt-4 pt-3 border-t border-cream flex items-center justify-between gap-3">' +
+            '<button type="button" class="open-modal inline-flex items-center gap-1.5 text-[10px] tracking-[.16em] font-semibold text-espresso hover:text-gold transition-colors" data-index="' + procedures.indexOf(p) + '">' +
+              'SAIBA MAIS <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i></button>' +
+            '<span class="hidden sm:inline text-[9px] tracking-[.2em] uppercase text-taupe">Consulte</span>' +
+          '</div>' +
+        '</div>' +
+      '</article>'
+    ).join('');
+    hydrate(grid);
+  }
+
+  /* ---------- PORTFÓLIO ---------- */
+  function renderPortfolio(filter) {
+    const grid = $('#portfolioGrid');
+    const list = portfolio.filter(p => filter === 'all' || p.category === filter);
+    grid.innerHTML = list.map((p, i) =>
+      '<figure class="card border border-cream bg-offwhite" data-reveal style="--d:' + (i * 60) + 'ms">' +
+        '<div class="media aspect-[3/4]">' + mediaHTML(p.image, p.label, p.label) + '</div>' +
+        '<figcaption class="px-4 py-3 text-[10px] tracking-[.2em] uppercase font-semibold text-taupe">' + esc(categories[p.category]) + '</figcaption>' +
+      '</figure>'
+    ).join('');
+    hydrate(grid);
+  }
+
+  /* ---------- FAQ ---------- */
+  function renderFaq() {
+    $('#faqList').innerHTML = faq.map((item, i) =>
+      '<div class="faq-item border-b border-bege/70" data-reveal style="--d:' + (i * 60) + 'ms">' +
+        '<h3>' +
+          '<button type="button" id="faq-btn-' + i + '" aria-expanded="false" aria-controls="faq-panel-' + i + '" ' +
+            'class="faq-trigger w-full flex items-center justify-between gap-6 text-left py-6 group">' +
+            '<span class="font-display text-xl sm:text-2xl text-espresso group-hover:text-brown transition-colors">' + esc(item.q) + '</span>' +
+            '<span class="faq-sign" aria-hidden="true"></span>' +
+          '</button>' +
+        '</h3>' +
+        '<div class="faq-panel" id="faq-panel-' + i + '" role="region" aria-labelledby="faq-btn-' + i + '">' +
+          '<p class="pb-7 pr-10 text-[15px] leading-relaxed text-taupe">' + esc(item.a) + '</p>' +
+        '</div>' +
+      '</div>'
+    ).join('');
+
+    $$('.faq-trigger').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const panel = $('#' + btn.getAttribute('aria-controls'));
+        const isOpen = item.classList.contains('open');
+
+        $$('.faq-item.open').forEach(o => {
+          o.classList.remove('open');
+          $('.faq-trigger', o).setAttribute('aria-expanded', 'false');
+          $('.faq-panel', o).style.maxHeight = '0px';
+        });
+
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+          panel.style.maxHeight = panel.scrollHeight + 'px';
+        }
+      });
+    });
+
+    window.addEventListener('resize', () => {
+      const open = $('.faq-item.open');
+      if (open) $('.faq-panel', open).style.maxHeight = $('.faq-panel', open).scrollHeight + 'px';
+    });
+    hydrate($('#faqList'));
+  }
+
+  /* ---------- FILTROS ---------- */
+  function bindFilters(selector, render) {
+    const btns = $$(selector);
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        btns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        render(btn.dataset.filter);
+      });
+    });
+  }
+
+  /* ---------- MODAL ---------- */
+  const modal = $('#modal');
+  let lastFocus = null;
+
+  function openModal(index) {
+    const p = procedures[index];
+    if (!p) return;
+    lastFocus = document.activeElement;
+    $('#modalCat').textContent = categories[p.category];
+    $('#modalTitle').textContent = p.name;
+    $('#modalDesc').textContent = p.description;
+    $('#modalMedia').innerHTML = mediaHTML(p.image, p.name, 'Inserir foto — ' + p.name);
+    $('#modalCta').href = wa(p.whatsappMessage);
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    hydrate(modal);
+    setTimeout(() => { const c = $('[data-close]', modal.querySelector('.panel')); if (c) c.focus(); }, 60);
+  }
+
+  function closeModal() {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
+  }
+
+  modal.addEventListener('click', e => { if (e.target.closest('[data-close]')) closeModal(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      if (modal.classList.contains('open')) closeModal();
+      if ($('#mobileMenu').classList.contains('open')) toggleMenu(false);
+    }
+    if (e.key === 'Tab' && modal.classList.contains('open')) {
+      const f = $$('a[href],button,input,select,textarea,[tabindex]:not([tabindex="-1"])', modal).filter(el => el.offsetParent !== null);
+      if (!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('.open-modal');
+    if (btn) openModal(Number(btn.dataset.index));
+  });
+
+  /* ---------- MENU MOBILE ---------- */
+  const menuBtn = $('#menuBtn'), mobileMenu = $('#mobileMenu');
+  function toggleMenu(open) {
+    mobileMenu.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.innerHTML = open ? '<i data-lucide="x" class="w-5 h-5"></i>' : '<i data-lucide="menu" class="w-5 h-5"></i>';
+    menuBtn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    document.body.style.overflow = open ? 'hidden' : '';
+    hydrate(menuBtn);
+  }
+  menuBtn.addEventListener('click', () => toggleMenu(!mobileMenu.classList.contains('open')));
+  $$('.mnav').forEach(a => a.addEventListener('click', () => toggleMenu(false)));
+
+  /* ---------- HEADER NO SCROLL ---------- */
+  const headerInner = $('#headerInner'), header = $('#header');
+  function onScroll() {
+    const y = window.scrollY;
+    if (y > 40) {
+      header.classList.add('bg-offwhite/80', 'backdrop-blur-md');
+      headerInner.classList.add('border-cream', 'py-3');
+      headerInner.classList.remove('border-transparent', 'py-5');
+    } else {
+      header.classList.remove('bg-offwhite/80', 'backdrop-blur-md');
+      headerInner.classList.remove('border-cream', 'py-3');
+      headerInner.classList.add('border-transparent', 'py-5');
+    }
+    $('#toTop').classList.toggle('show', y > 800);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  $('#toTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' }));
+
+  /* ---------- REVEALS ---------- */
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+
+  function observe(scope) { $$('[data-reveal]:not(.in)', scope || document).forEach(el => io.observe(el)); }
+
+  /* ---------- CONTADORES ---------- */
+  const counterIO = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      const el = en.target;
+      counterIO.unobserve(el);
+      const target = parseFloat(el.dataset.count);
+      const dec = parseInt(el.dataset.decimals || '0', 10);
+      if (reduced) { el.textContent = target.toFixed(dec).replace('.', ','); return; }
+      const dur = 1400; const t0 = performance.now();
+      (function step(now) {
+        const k = Math.min((now - t0) / dur, 1);
+        const val = target * (1 - Math.pow(1 - k, 3));
+        el.textContent = val.toFixed(dec).replace('.', ',');
+        if (k < 1) requestAnimationFrame(step);
+      })(performance.now());
+    });
+  }, { threshold: 0.6 });
+
+  /* ---------- FORMULÁRIO ---------- */
+  function bindForm() {
+    const select = $('#fProcedimento');
+    select.innerHTML = ['<option value="uma avaliação de orientação">Ainda não sei — quero orientação</option>']
+      .concat(procedures.map(p => '<option value="' + esc(p.name) + '">' + esc(p.name) + '</option>')).join('');
+
+    $('#interestForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const nome = $('#fNome').value.trim();
+      const err = $('#fNomeErr');
+      if (!nome) { err.classList.remove('hidden'); $('#fNome').focus(); return; }
+      err.classList.add('hidden');
+      const cidade = $('#fCidade').value;
+      const proc = $('#fProcedimento').value;
+      const extra = $('#fMensagem').value.trim();
+      let msg = 'Olá, Layara! Meu nome é ' + nome + ', sou de ' + cidade + ' e tenho interesse em ' + proc + '. Gostaria de mais informações.';
+      if (extra) msg += ' ' + extra;
+      window.open(wa(msg), '_blank', 'noopener');
+    });
+  }
+
+  /* ---------- ÍCONES ---------- */
+  function hydrate(scope) {
+    if (window.lucide) window.lucide.createIcons();
+    observe(scope);
+  }
+
+  /* ---------- PRELOADER ---------- */
+  function runPreloader() {
+    const pre = $('#preloader'), fill = $('#plFill'), num = $('#plNum');
+    const finish = () => {
+      pre.classList.add('done');
+      document.body.classList.add('ready');
+      setTimeout(() => { pre.style.display = 'none'; }, 1100);
+      setTimeout(() => { $('#waFloat').classList.add('show'); }, reduced ? 0 : 1200);
+      $$('[data-count]').forEach(el => counterIO.observe(el));
+    };
+    if (reduced) { pre.style.display = 'none'; document.body.classList.add('ready'); $('#waFloat').classList.add('show'); $$('[data-count]').forEach(el => counterIO.observe(el)); return; }
+
+    const dur = 1500, t0 = performance.now();
+    (function step(now) {
+      const k = Math.min((now - t0) / dur, 1);
+      const v = Math.round(100 * (1 - Math.pow(1 - k, 2)));
+      num.textContent = v;
+      fill.style.width = v + '%';
+      if (k < 1) requestAnimationFrame(step); else setTimeout(finish, 260);
+    })(performance.now());
+  }
+
+  /* ---------- INICIALIZAÇÃO ---------- */
+  document.addEventListener('DOMContentLoaded', () => {
+    bindLinks();
+    fillStaticMedia();
+    renderProcedures('all');
+    renderPortfolio('all');
+    renderFaq();
+    bindFilters('.filter-proc', renderProcedures);
+    bindFilters('.filter-port', renderPortfolio);
+    bindForm();
+    hydrate();
+    onScroll();
+    runPreloader();
+  });
+})();
+</script>
+</body>
+</html>
